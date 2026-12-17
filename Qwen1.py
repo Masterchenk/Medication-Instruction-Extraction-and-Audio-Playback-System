@@ -3,7 +3,7 @@ import sys
 from dashscope import Generation
 from OCR import extract_text_from_images
 
-dashscope.api_key = "sk-7fb20e6fc3ac4834a14e2b044926bdcf"
+dashscope.api_key = ""
 
 
 # 定义调用大模型的函数
